@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Cambo&display=swap');
+body{
+    background: linear-gradient(to bottom, #f7bfd8, #fbd5e5, #fdeaf2);
+    background-attachment: fixed;
+    text-align: center;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    font-family: "Cambo", serif;
+    font-weight: 300;
+    font-style: normal;
+}
+#pagina{
+    background: #eb9ac0;
+    width: 900px;
+    position: absolute;
+    margin: 0 auto;
+    top: 200px;
+    box-shadow: -5px 5px 10px #a06782;
+     cursor: url(/—Pngtree—magnifying\ glass\ vector\ material\ png_2526323.png), auto;
+    display: inline-block;
+}
+#opcoes{
+    background-color: #fdeaf2;
+    border-radius: 5px;
+    height: 600px;
+    width: 300px;
+    position: relative;
+    left: 10px;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-family: "Cambo", serif;
+    font-weight: 550;
+    font-style: normal;
+
+}
+.botoes{
+    width: 280px;
+    font-size: 16px;
+    color: #a06782;
+    background-color:#fbd5e5;
+    border-radius: 5px;
+    border: #a06782 2px;
+    position: relative;
+    top: 70px;
+}
+#lupa{
+    position: relative;
+    left: 643px;
+    top: 100px;
+}
+#apresentacao{
+  color: #795463;
+  background-color: #fdeaf2;
+  position: absolute;
+  text-align: justify;
+  height: 600px;
+  width: 488px;
+  font-size: 15px;
+  margin-left: 350px;
+  margin-top: 0px;
+  padding: 5px;
+  line-height: 2px;
+
+}
+#titulo{
+    color: #795463;
+    position: absolute;
+    left: 82px;
+    top: 57px;
+    z-index: 2;
+    font-weight: 300;
+}
+
+#logo{
+    position: relative;
+    margin: 0 auto;
+    bottom: 100px;
+    width: 380px;
+    height: 380px;
+    z-index: 3;
+    }
+
+#livros{
+    position: relative;
+    left: 155px;
+    bottom: 639px;
+}
+#faixa::before{
+  content: "Textos";
+  width: 920px;
+  height: 50px;
+  font-size: 20px;
+  color: #795463;
+  background-color: #fdeaf2;
+  box-shadow: -2px 5px 10px #a06782;
+  position: absolute;
+  top: -10px;
+  left: -10px;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+#faixa::after{
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: 33px;
+    left: -9px;
+    background-color: #795463;
+    transform: rotate(20deg);
+    z-index: -1;
+}
+#quadrado{
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: 33px;
+    left: 898px;
+    background-color: #795463;
+    transform: rotate(-20deg);
+    z-index: -1;
+}
+.accordion {
+  background-color: #fdf4f8;
+  color: #795463;
+  position: relative;
+  top: 50px;
+  font-size: 19px;
+  cursor: pointer;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  border-left: solid 4px #795463;
+  border-bottom: none;
+  border-top: none;
+  border-right: none;
+  outline: none;
+  transition: 0.4s;
+  font-family: "Cambo", serif;
+  font-weight: 300;
+  font-style: normal;
+
+}
+
+.active, .accordion:hover {
+  background-color: #a06782;
+  color: #fdeaf2;
+}
+
+.painel {
+  padding: 0px 18px;
+  position: relative;
+  top: 50px;
+  font-size: 18px;
+  font-weight: 200;
+  color: rgb(255, 255, 255);
+  background-color: #fdf4f8;
+  max-height: 0;
+  text-align: left;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  line-height: 35px;}
+
+.accordion:after {
+  content: '\02193'; 
+  font-size: 13px;
+  color: #a06782;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after {
+  content: "\2191"; 
+  color: #fdeaf2;
+}
+
+a{
+  color: #795463;
+  text-decoration: none;
+
+}
+a:hover{
+  text-decoration: underline;
+}
+#frase{
+  font-style: italic;
+  font-size: 16px;
+}

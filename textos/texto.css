@@ -1,0 +1,20 @@
+#texto{
+  color: #795463;
+  background-color: #fdeaf2;
+  position: absolute;
+  text-align: justify;
+  font-size: 15px;
+  margin-top: 0px;
+  line-height: 2px;}
+
+h3{
+  text-align: center;
+  color:#795463;
+  text-decoration: underline;
+}
+body{
+  line-height: 1px;
+}
+#autor{
+  color:#795463;
+}

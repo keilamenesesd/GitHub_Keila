@@ -1,0 +1,61 @@
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="shortcut icon" type="imagex/png" href="/imagens/logosite.png">
+    <title>Página Inicial</title>
+</head>
+<body>
+<div id="pagina">
+    <div id="faixa"> A  </div>
+    <div id="quadrado"></div>
+    <h1 id="titulo">Categorias</h1>
+    <div id="opcoes">
+        <button class="accordion"> Poemas</button>
+            <div class="painel">
+               <div class="links"><a href="/html/poema1.html">A tempestade </a> </div>
+               <div class="links"><a href="/html/poema2.html">Canção do Exílio</a></div>
+               <div class="links"><a href="/html/poema3.html">Amor é fogo que arde sem se ver</a></div>
+               <div class="links"><a href="/html/poema4.html">O cacto</a></div>
+            </div>
+             <button class="accordion"> Biografias</button>
+            <div class="painel">
+               <a href="/poemas.html">Biografia 1</a>
+            </div>
+             <button class="accordion"> Contos</button>
+            <div class="painel">
+               <a href="/poemas.html">Conto 1</a>
+            </div>
+             <button class="accordion"> Escritores Oeirenses</button>
+            <div class="painel">
+               <a href="/poemas.html"> Escritor 1</a>
+            </div>
+</div>
+<img src="/imagens/close-up-de-varios-livro-aberto.jpg" alt="" id="livros" width="480px" height="320px">
+ <div id="apresentacao">Olá! Neste site você verá algumas obras clássicas e contemporâneas de autores brasileiros e Oeirenses. O site é dividido em topicos com fábulas, poemas, biografias e muito mais. Entre e surpreenda-se! <p id="frase">"É preciso que a leitura seja um ato de amor." - Paulo Freire</p>
+    </div>
+<div id="lupa"></div>
+</div>
+<img src="/imagens/logo.png-removebg-preview.png" alt="" id="logo">
+<script>
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var panel = this.nextElementSibling;
+    if (panel.style.maxHeight) {
+      panel.style.maxHeight = null;
+    } else {
+      panel.style.maxHeight = panel.scrollHeight + "px";
+    }
+  });
+}
+</script>
+</body>
+</html>
+</body>
+</html>
